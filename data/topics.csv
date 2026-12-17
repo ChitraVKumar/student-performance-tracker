@@ -1,0 +1,61 @@
+topic_id,class,board,chapter_no,chapter_name,topic_name
+C6-01A,6,CBSE & Telangana SSC,1,Whole Numbers,Properties of whole numbers
+C6-01B,6,CBSE & Telangana SSC,1,Whole Numbers,Number line
+C6-01C,6,CBSE & Telangana SSC,1,Whole Numbers,Patterns
+C6-02A,6,CBSE & Telangana SSC,2,Fractions,Equivalent fractions
+C6-02B,6,CBSE & Telangana SSC,2,Fractions,Addition & subtraction
+C6-02C,6,CBSE & Telangana SSC,2,Fractions,Word problems
+C6-03A,6,CBSE & Telangana SSC,3,Decimals,Place value
+C6-03B,6,CBSE & Telangana SSC,3,Decimals,Conversion to fractions
+C6-03C,6,CBSE & Telangana SSC,3,Decimals,Operations
+C6-04A,6,CBSE & Telangana SSC,4,Basic Geometry,Lines & line segments
+C6-04B,6,CBSE & Telangana SSC,4,Basic Geometry,Angles
+C6-04C,6,CBSE & Telangana SSC,4,Basic Geometry,Polygons
+C7-01A,7,CBSE & Telangana SSC,1,Integers,Addition & subtraction
+C7-01B,7,CBSE & Telangana SSC,1,Integers,Multiplication & division
+C7-01C,7,CBSE & Telangana SSC,1,Integers,Properties
+C7-02A,7,CBSE & Telangana SSC,2,Fractions & Decimals,Multiplying fractions
+C7-02B,7,CBSE & Telangana SSC,2,Fractions & Decimals,Dividing fractions
+C7-02C,7,CBSE & Telangana SSC,2,Fractions & Decimals,Decimal operations
+C7-03A,7,CBSE & Telangana SSC,3,Simple Equations,Forming equations
+C7-03B,7,CBSE & Telangana SSC,3,Simple Equations,Solving equations
+C7-03C,7,CBSE & Telangana SSC,3,Simple Equations,Word problems
+C7-04A,7,CBSE & Telangana SSC,4,Lines & Angles,Pairs of angles
+C7-04B,7,CBSE & Telangana SSC,4,Lines & Angles,Transversals
+C7-04C,7,CBSE & Telangana SSC,4,Lines & Angles,Angle problems
+C7-CAM-01A,7,Cambridge,1,Integers,Negative numbers
+C7-CAM-01B,7,Cambridge,1,Integers,Multiples & factors
+C7-CAM-01C,7,Cambridge,1,Integers,Squares & roots
+C7-CAM-02A,7,Cambridge,2,Expressions & Equations,Simplifying expressions
+C7-CAM-02B,7,Cambridge,2,Expressions & Equations,Solving equations
+C7-CAM-02C,7,Cambridge,2,Expressions & Equations,Formulae
+C7-CAM-03A,7,Cambridge,3,Angles,Angles on a line
+C7-CAM-03B,7,Cambridge,3,Angles,Angles in triangles
+C7-CAM-03C,7,Cambridge,3,Angles,Constructions
+C7-CAM-04A,7,Cambridge,4,Fractions,Ordering fractions
+C7-CAM-04B,7,Cambridge,4,Fractions,Fraction operations
+C7-CAM-04C,7,Cambridge,4,Fractions,Fractions of amounts
+C8-01A,8,CBSE & Telangana SSC,1,Rational Numbers,Properties
+C8-01B,8,CBSE & Telangana SSC,1,Rational Numbers,Number line
+C8-01C,8,CBSE & Telangana SSC,1,Rational Numbers,Operations
+C8-02A,8,CBSE & Telangana SSC,2,Linear Equations in One Variable,Solving equations
+C8-02B,8,CBSE & Telangana SSC,2,Linear Equations in One Variable,Variables on both sides
+C8-02C,8,CBSE & Telangana SSC,2,Linear Equations in One Variable,Word problems
+C8-03A,8,CBSE & Telangana SSC,3,Squares & Square Roots,Perfect squares
+C8-03B,8,CBSE & Telangana SSC,3,Squares & Square Roots,Prime factorisation method
+C8-03C,8,CBSE & Telangana SSC,3,Squares & Square Roots,Long division method
+C8-04A,8,CBSE & Telangana SSC,4,Mensuration,Area of polygons
+C8-04B,8,CBSE & Telangana SSC,4,Mensuration,Surface area
+C8-04C,8,CBSE & Telangana SSC,4,Mensuration,Volume
+C9-01A,9,CBSE & Telangana SSC,1,Number Systems,Irrational numbers
+C9-01B,9,CBSE & Telangana SSC,1,Number Systems,Real numbers & decimals
+C9-01C,9,CBSE & Telangana SSC,1,Number Systems,Laws of exponents
+C9-02A,9,CBSE & Telangana SSC,2,Polynomials,Zeroes of a polynomial
+C9-02B,9,CBSE & Telangana SSC,2,Polynomials,Remainder theorem
+C9-02C,9,CBSE & Telangana SSC,2,Polynomials,Factorisation & identities
+C9-03A,9,CBSE & Telangana SSC,3,Coordinate Geometry,Cartesian system
+C9-03B,9,CBSE & Telangana SSC,3,Coordinate Geometry,Plotting points
+C9-03C,9,CBSE & Telangana SSC,3,Coordinate Geometry,Quadrants
+C9-04A,9,CBSE & Telangana SSC,4,Triangles,Congruence rules
+C9-04B,9,CBSE & Telangana SSC,4,Triangles,Properties of triangles
+C9-04C,9,CBSE & Telangana SSC,4,Triangles,Inequalities
