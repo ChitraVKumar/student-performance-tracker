@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TutorLens dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TutorLens</h1>
+    <p id="period"></p>
+  </header>
+
+  <form class="filters" aria-label="Filters">
+    <label>Class <select id="class-filter"></select></label>
+    <label>Student <select id="student-filter"></select></label>
+  </form>
+
+  <main id="view" aria-live="polite"></main>
+
+  <footer>Simulated data. Student IDs do not refer to real people.</footer>
+  <div id="tooltip" role="status" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,2 +1,6 @@
+numpy
 pandas
+pytest
+
+# Only needed for report.py --ai
 google-genai
