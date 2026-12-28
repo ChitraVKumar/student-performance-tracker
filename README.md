@@ -1,29 +1,73 @@
 # TutorLens
 
-**AI progress reports for tutors.**
-TutorLens turns raw test scores into trend analysis and parent-ready progress reports written by AI.
+**Which students need help, what should they practise, and how do you tell their parents?**
 
-> Independent case study built on simulated (dummy) data. Student IDs are anonymised (S01–S12).
+TutorLens turns a tutor's raw test scores into a trend analysis, an interactive dashboard and a
+progress report for each student's parents.
 
-## What it does
-- Tracks maths scores for 12 students (Classes 6–9; CBSE, Telangana SSC and Cambridge)
-- Finds each student's average, monthly trend and weakest topics
-- Uses Gemini AI to write a short progress report for parents, based only on the student's numbers
+> Independent case study built on simulated data. The 12 student IDs (S01–S12) do not refer to real people.
 
-## Example finding
-Student **S08**'s average fell from **52.5% (Oct) → 42.2% (Nov) → 38.4% (Dec)**.
-The weakest topics were **Word problems (32%)**, **Area of polygons (35%)** and **Surface area (35%)**, pointing to applied maths as the area to practise next.
+**[Read the full report](REPORT.md)** · [See a parent report](reports/students/S08.md) · [See the code](python/analysis.py)
 
-## Tools
-Excel · SQL (SQLite) · Python (pandas) · Gemini AI · Power BI *(in progress)*
+![Dashboard overview](images/dashboard.png)
 
-## Project structure
-| Folder | Contents |
+## Key results
+
+| | |
 |---|---|
-| `data/` | Excel workbook and CSV exports (students, topics, scores) |
-| `database/` | SQLite database `student_tracker.db` |
-| `sql/` | `schema.sql` (table design) and `analysis.sql` (analysis queries) |
-| `python/` | `report.py` (analysis + AI report) and `requirements.txt` |
+| **2 of 12 students need attention** | S07 and S08 both show a clear fall in scores. S08 also has the lowest average, at 45.4%. |
+| **S08 fell from 52.5% to 38.4%** | But classmates also dropped on the same topics. S08 trailed them by 10.5 points in October and 14.7 in December, which is not a clear widening. |
+| **7 of 17 weak topics rest on one assessment** | They include S08's three lowest: word problems, area of polygons and surface area. The reports say so and suggest checking again. |
+| **12 parent reports from one command** | Each uses only that student's figures and never mentions another student. |
 
-## Status
-🚧 In progress: next up are reports for every student, deeper analysis and a Power BI dashboard.
+## How it works
+
+1. **Collect.** Scores are entered in an Excel workbook that checks each entry, then exported to CSV.
+2. **Store.** A SQLite database links students, topics and scores, and rejects impossible marks.
+3. **Analyse.** SQL and pandas work out averages, trends, weak topics and the gap to classmates on the same topics.
+4. **Show.** A dashboard in HTML, CSS and JavaScript lets the tutor filter by class and open any student.
+5. **Report.** A template writes each parent report. Gemini AI can write them instead, and any report with a percentage that is not in the data is rejected.
+
+![A student's page in the dashboard](images/student-page.png)
+
+## Run it
+
+You need Python 3.11 or newer. To see the dashboard, just open `dashboard/index.html` in a browser.
+
+```bash
+git clone https://github.com/ChitraVKumar/student-performance-tracker.git
+cd student-performance-tracker
+pip install -r python/requirements.txt
+
+python python/report.py                 # a report for every student, in reports/students/
+python python/report.py --student S08   # one student
+python python/build_dashboard.py        # refresh the dashboard's figures
+python -m pytest                        # run the tests
+```
+
+**To have Gemini write the reports,** set your own key in `GEMINI_API_KEY` and add `--ai`. The
+reports go to `reports/ai/`. This sends the student's ID, scores and topic names to Google.
+
+**To add new scores,** update the CSV files in `data/`, then run `python python/build_database.py`
+followed by the report and dashboard commands.
+
+## What is in the repository
+
+| Path | Contents |
+|---|---|
+| `REPORT.md` | Findings, method and limits |
+| `dashboard/` | The interactive dashboard |
+| `reports/students/` | A parent report for each student |
+| `python/` | Analysis, reports, and scripts that build the dashboard data and database |
+| `sql/` | Table design and six analysis queries |
+| `data/` | Excel workbook and CSV exports |
+| `database/` | SQLite database |
+| `tests/` | Checks that SQL, Python, the workbook export and the reports agree |
+
+## Skills shown
+
+- **Data analysis:** fair comparisons, trend testing, knowing when there is too little data
+- **SQL:** relational design, constraints, joins, common table expressions, window functions
+- **Python:** pandas, NumPy, command-line tools, pytest
+- **Web development:** HTML, CSS and JavaScript, with SVG charts, keyboard access, dark mode and a phone layout
+- **AI integration:** prompt design and automatic checks on the output
